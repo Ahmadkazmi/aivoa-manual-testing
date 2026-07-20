@@ -29,6 +29,16 @@ Perform functional and UI testing of the AIVOA website.
 - Microsoft Excel
 - Manual Testing Techniques
 
+## Skills Demonstrated
+- Manual Testing
+- Test Case Design
+- Bug Reporting
+- Severity Analysis
+- UI Validation
+- Functional Testing
+- Mobile Responsiveness Testing
+  
+
 ## Repository Structure
 - `AIVOA_Test_Report.xlsx` → Main test execution report
 - `Screenshots/` → Bug evidence screenshots
